@@ -1,0 +1,17 @@
+.venv
+.tools
+__pycache__
+*.pyc
+.pytest_cache
+
+dashboard/node_modules
+dashboard/dist
+
+data/*.mp4
+data/*.db
+data/events.jsonl
+data/test_events.jsonl
+data/sample_events.jsonl
+
+*.pt
+pipeline/*.pt

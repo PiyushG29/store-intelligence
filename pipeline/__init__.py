@@ -1,0 +1,1 @@
+"""CCTV detection pipeline package."""

@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local tooling
+.tools/
+
+# Frontend dependencies and build output
+dashboard/node_modules/
+dashboard/dist/
+
+# Challenge dataset, raw videos, runtime databases, and generated event streams
+data/*
+test_output.txt
+
+# Downloaded model weights
+*.pt
+pipeline/*.pt
+
+# Logs and local environment files
+*.log
+.env
+.env.*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
